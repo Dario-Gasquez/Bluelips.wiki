@@ -8,7 +8,7 @@
         * [BLEServicesManager](#bleservicesmanager)
     * [Services](#services)
         * [Peripheral Scanning](#peripheral-scanning)
-        * [Perihperal Connection](#peripheral-connection)
+        * [Peripheral Connection](#peripheral-connection)
         * [Peripheral Disconnection](#peripheral-disconnection)
         * [Pairing and Bonding](#pairing-and-bonding)
     * [External References](#external-references)        
@@ -42,7 +42,7 @@ This service allows a client application to scan (and obtain a list) of availabl
 ![](images/peripheral-scanning-sequence-diagram.png)
 
 
-#### Perihperal Connection
+#### Peripheral Connection
 This services comes into play once a list of devices has been scanned and the client application wants to connect to one of the available BLE peripherals.
 ![](images/peripheral-connection-sequence-diagram.png)
 
